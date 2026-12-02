@@ -1,0 +1,11 @@
+command_id: D016.1EC64E80.22DA34|ta=32,fc=1,c=1D
+test_cases:
+- expected_values:
+    S60_GEAR_RAT_ACT: 1.25977
+  response: 1EC64E800562DA34142B
+- expected_values:
+    S60_GEAR_RAT_ACT: 3.06074
+  response: 1EC64E800562DA343100
+- expected_values:
+    S60_GEAR_RAT_ACT: 15.99
+  response: 1EC64E800562DA34FFFF
