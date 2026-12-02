@@ -1,8 +1,8 @@
 command_id: D01A.1F402E80.224090|ta=01,fc=1,c=1D
 test_cases:
 - expected_values:
-    S60_BAT_CURRENT: -10.4375
-  response: 1F402E80056240901F59
+    S60_BAT_CURRENT: -14
+  response: 1F402E80056240901F20
 - expected_values:
     S60_BAT_CURRENT: -1.75
   response: 1F402E80056240901FE4
