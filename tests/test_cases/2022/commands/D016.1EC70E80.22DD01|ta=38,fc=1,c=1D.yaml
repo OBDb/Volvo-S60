@@ -1,0 +1,32 @@
+command_id: D016.1EC70E80.22DD01|ta=38,fc=1,c=1D
+test_cases:
+- expected_values:
+    S60_DEM_ODO: 62581
+  response: 1EC70E800662DD0100F475
+- expected_values:
+    S60_DEM_ODO: 62582
+  response: 1EC70E800662DD0100F476
+- expected_values:
+    S60_DEM_ODO: 62584
+  response: 1EC70E800662DD0100F478
+- expected_values:
+    S60_DEM_ODO: 62585
+  response: 1EC70E800662DD0100F479
+- expected_values:
+    S60_DEM_ODO: 62586
+  response: 1EC70E800662DD0100F47A
+- expected_values:
+    S60_DEM_ODO: 62587
+  response: 1EC70E800662DD0100F47B
+- expected_values:
+    S60_DEM_ODO: 62588
+  response: 1EC70E800662DD0100F47C
+- expected_values:
+    S60_DEM_ODO: 62589
+  response: 1EC70E800662DD0100F47D
+- expected_values:
+    S60_DEM_ODO: 62590
+  response: 1EC70E800662DD0100F47E
+- expected_values:
+    S60_DEM_ODO: 62591
+  response: 1EC70E800662DD0100F47F
