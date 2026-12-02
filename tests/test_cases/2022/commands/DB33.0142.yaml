@@ -32,6 +32,11 @@ test_cases:
     18DAF1CB0441423630
     18DAF1CA04414236D9
 - expected_values:
+    VPWR: 12.241
+  response: |-
+    18DAF110044142005C
+    18DAF1180441422FD1
+- expected_values:
     VPWR: 13.762
   response: |-
     18DAF110044142005C
@@ -55,6 +60,11 @@ test_cases:
 - expected_values:
     VPWR: 12.031
   response: 18DAF1100441422EFF
+- expected_values:
+    VPWR: 12.198
+  response: |-
+    18DAF1100441422FA5
+    18DAF1180441422FA6
 - expected_values:
     VPWR: 12.29
   response: 18DAF1100441423002
