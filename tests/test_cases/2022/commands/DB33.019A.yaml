@@ -2,6 +2,18 @@ command_id: DB33.019A
 test_cases:
 - expected_values:
     EHEV_MODE: CSM
+    EHEV_MODE_SUP: 0
+    HEV_BATT_A: 0.3
+    HEV_BATT_A_SUP: 1
+    HEV_BATT_V: 45.90625
+    HEV_BATT_V_SUP: 1
+    HEV_MODE: CSM
+    HEV_MODE_SUP: 0
+  response: |-
+    18DAF1101008419A06000B7A
+    18DAF1102100030000000000
+- expected_values:
+    EHEV_MODE: CSM
     EHEV_MODE_SUP: 1
     HEV_BATT_A: 171.8
     HEV_BATT_A_SUP: 1

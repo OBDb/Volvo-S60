@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     APP_D: 7.45098
   response: 18DAF11003414913
+- expected_values:
+    APP_D: 7.84314
+  response: 18DAF11003414914
