@@ -4,6 +4,9 @@ test_cases:
     S60_BAT_V: 12.4
   response: 1F402E80056240CD0128
 - expected_values:
+    S60_BAT_V: 12.675
+  response: 1F402E80056240CD0133
+- expected_values:
     S60_BAT_V: 12.85
   response: 1F402E80056240CD013A
 - expected_values:
