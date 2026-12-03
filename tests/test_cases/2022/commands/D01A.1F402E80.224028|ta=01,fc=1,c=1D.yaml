@@ -4,5 +4,5 @@ test_cases:
     S60_BAT_ST_CHG: 83.2
   response: 1F402E80056240280340
 - expected_values:
-    S60_BAT_ST_CHG: 91.9
-  response: 1F402E80056240280397
+    S60_BAT_ST_CHG: 93.1
+  response: 1F402E800562402803A3
