@@ -4,5 +4,5 @@ test_cases:
     BAT_SOC: 0
   response: 18DAF11003415B00
 - expected_values:
-    BAT_SOC: 69.41176
-  response: 18DAF11003415BB1
+    BAT_SOC: 99.60784
+  response: 18DAF11003415BFE
