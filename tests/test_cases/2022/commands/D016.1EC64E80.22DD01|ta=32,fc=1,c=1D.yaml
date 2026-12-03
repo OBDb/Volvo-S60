@@ -4,5 +4,5 @@ test_cases:
     S60_ODO: 62581
   response: 1EC64E800662DD0100F475
 - expected_values:
-    S60_ODO: 62621
-  response: 1EC64E800662DD0100F49D
+    S60_ODO: 62649
+  response: 1EC64E800662DD0100F4B9
