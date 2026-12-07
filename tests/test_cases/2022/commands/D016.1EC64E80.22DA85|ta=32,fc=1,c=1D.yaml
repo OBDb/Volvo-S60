@@ -1,6 +1,9 @@
 command_id: D016.1EC64E80.22DA85|ta=32,fc=1,c=1D
 test_cases:
 - expected_values:
+    S60_GEAR: 0
+  response: 1EC64E800562DA850000
+- expected_values:
     S60_GEAR: 1
   response: 1EC64E800562DA850001
 - expected_values:
@@ -9,6 +12,9 @@ test_cases:
 - expected_values:
     S60_GEAR: 3
   response: 1EC64E800562DA850003
+- expected_values:
+    S60_GEAR: 4
+  response: 1EC64E800562DA850004
 - expected_values:
     S60_GEAR: 5
   response: 1EC64E800562DA850005
