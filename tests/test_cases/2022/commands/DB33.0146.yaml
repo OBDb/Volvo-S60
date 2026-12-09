@@ -4,5 +4,8 @@ test_cases:
     AAT: 9
   response: 18DAF11003414631
 - expected_values:
-    AAT: 215
+    AAT: 31
+  response: 18DAF11003414647
+- expected_values:
+    AAT: null
   response: 18DAF110034146FF
