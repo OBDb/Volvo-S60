@@ -76,6 +76,11 @@ supported_commands_by_ecu:
   - 0146:AAT
   - 0149:APP_D
 unsupported_commands_by_ecu:
+  "7E1":
+  - 7E1.7E9.0105
+  - 7E1.7E9.010C
+  - 7E1.7E9.010D
+  - 7E1.7E9.0131
   "D016":
   - D016.1EC60E80.22033E|ta=30,fc=1,c=1D:S60_BOOST_AIR_P_AFTER
   - D016.1EC60E80.220341|ta=30,fc=1,c=1D:S60_BOOST_AIR_T
