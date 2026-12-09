@@ -1,0 +1,23 @@
+command_id: D018.1F002E80.2261BB|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    S60_ODO_18: 62794
+  response: 1F002E80066261BB00F54A
+- expected_values:
+    S60_ODO_18: 62795
+  response: 1F002E80066261BB00F54B
+- expected_values:
+    S60_ODO_18: 62797
+  response: 1F002E80066261BB00F54D
+- expected_values:
+    S60_ODO_18: 62799
+  response: 1F002E80066261BB00F54F
+- expected_values:
+    S60_ODO_18: 62801
+  response: 1F002E80066261BB00F551
+- expected_values:
+    S60_ODO_18: 62803
+  response: 1F002E80066261BB00F553
+- expected_values:
+    S60_ODO_18: 62804
+  response: 1F002E80066261BB00F554
