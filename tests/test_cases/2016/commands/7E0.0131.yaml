@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     CLR_DIST: 33083
   response: 7E8044131813B
+- expected_values:
+    CLR_DIST: 33279
+  response: 7E804413181FF
+- expected_values:
+    CLR_DIST: 33280
+  response: '7E80441318200'
+- expected_values:
+    CLR_DIST: 33792
+  response: '7E80441318400'
