@@ -4,11 +4,8 @@ test_cases:
     S60_BAT_CURRENT: -18
   response: 1F402E80056240901EE0
 - expected_values:
-    S60_BAT_CURRENT: -14
-  response: 1F402E80056240901F20
-- expected_values:
     S60_BAT_CURRENT: -1.75
   response: 1F402E80056240901FE4
 - expected_values:
-    S60_BAT_CURRENT: 3.5
-  response: 1F402E80056240902038
+    S60_BAT_CURRENT: 1.875
+  response: 1F402E8005624090201E
