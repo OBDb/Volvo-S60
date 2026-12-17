@@ -1,8 +1,8 @@
 command_id: D016.1EC60E80.22033E|ta=30,fc=1,c=1D
 test_cases:
 - expected_values:
-    S60_BOOST_AIR_P_AFTER: 132.26
-  response: 1EC60E800562033E33AA
+    S60_BOOST_AIR_P_AFTER: 131.55
+  response: 1EC60E800562033E3363
 - expected_values:
     S60_BOOST_AIR_P_AFTER: 132.98
   response: 1EC60E800562033E33F2
