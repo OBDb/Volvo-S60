@@ -1,0 +1,14 @@
+command_id: D018.1F002E80.2261BB|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    S60_ODO_18: 51426
+  response: 1F002E80066261BB00C8E2
+- expected_values:
+    S60_ODO_18: 51455
+  response: 1F002E80066261BB00C8FF
+- expected_values:
+    S60_ODO_18: 51456
+  response: 1F002E80066261BB00C900
+- expected_values:
+    S60_ODO_18: 73247
+  response: 1F002E80066261BB011E1F
