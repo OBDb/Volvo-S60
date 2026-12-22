@@ -1,0 +1,7 @@
+command_id: D016.1EC64E80.22D96B|ta=32,fc=1,c=1D
+test_cases:
+- expected_values:
+    S60_CLU_ACTUATOR_1_T: 1028
+  response: |-
+    1EC64E80100A62D96B040404
+    1EC64E802104040404000000
