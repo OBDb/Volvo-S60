@@ -7,5 +7,5 @@ test_cases:
     S60_ODO: 62719
   response: 1EC64E800662DD0100F4FF
 - expected_values:
-    S60_ODO: 63232
-  response: 1EC64E800662DD0100F700
+    S60_ODO: 63489
+  response: 1EC64E800662DD0100F801
