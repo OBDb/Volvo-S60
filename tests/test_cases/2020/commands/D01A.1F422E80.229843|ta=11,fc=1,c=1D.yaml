@@ -8,6 +8,9 @@ test_cases:
   response: 1F422E8005629843685C
 - expected_values:
     S60_INTERIOR_T: 24
+  response: 1F422E8005629843693C
+- expected_values:
+    S60_INTERIOR_T: 24
   response: 1F422E8005629843695C
 - expected_values:
     S60_INTERIOR_T: 28.8
