@@ -7,6 +7,9 @@ test_cases:
     S60_MODULE_CURRENT: 1141
   response: 1EC70E80056219460475
 - expected_values:
+    S60_MODULE_CURRENT: 1157
+  response: 1EC70E80056219460485
+- expected_values:
     S60_MODULE_CURRENT: 1276
   response: 1EC70E800562194604FC
 - expected_values:
