@@ -20,4 +20,7 @@ test_cases:
   response: 1F422E80066243371A4410
 - expected_values:
     S60_HEAT_EXCHANGER_T_V_2: 83.2
+  response: 1F422E80066243371A9410
+- expected_values:
+    S60_HEAT_EXCHANGER_T_V_2: 83.2
   response: 1F422E80066243371AE410
