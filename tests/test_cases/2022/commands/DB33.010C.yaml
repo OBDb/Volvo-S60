@@ -4,8 +4,8 @@ test_cases:
     RPM: 0
   response: 18DAF11004410C0000
 - expected_values:
-    RPM: 1151.75
-  response: 18DAF11004410C11FF
+    RPM: 767.75
+  response: 18DAF11004410C0BFF
 - expected_values:
     RPM: 4712.25
   response: 18DAF11004410C49A1
